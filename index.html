@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contec e Velosfera · Fachada e totem | Oficina OLLI</title>
 <meta name="description" content="Apresentação da fachada e do totem iluminado da Contec e da Velosfera, pela Oficina OLLI.">
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contec e Velosfera · Fachada e totem | Oficina OLLI">
@@ -130,15 +131,12 @@ footer{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-cont
 
 <section class="band dk" id="videos"><div class="wrap"><h2>A fachada <b>em movimento</b></h2><div class="vids" id="vids"></div></div></section>
 
-<section class="end"><img src="img/r8.jpg" alt="Fachada vista do outro lado da rua"><div><h2>O que achou <b style="color:var(--y);background:none">do projeto</b>?</h2><p class="lead">Fale direto com a Mayse pelo WhatsApp: (62) 9944-4402.</p><div class="row"><a class="btn p" id="ap" target="_blank" rel="noopener">Aprovar o projeto</a><a class="btn g" id="aj" target="_blank" rel="noopener">Pedir um ajuste</a></div></div></section>
+<section class="end"><img src="img/r8.jpg" alt="Fachada vista do outro lado da rua"><div><h2>O que achou <b style="color:var(--y);background:none">do projeto</b>?</h2><p class="lead">Toque em um dos botões e fale direto com a Mayse pelo WhatsApp.</p><div class="row"><a class="btn p" id="ap" href="https://wa.me/556299444402?text=Ol%C3%A1%2C%20Mayse%21%20Vi%20a%20apresenta%C3%A7%C3%A3o%20da%20Contec%20e%20Velosfera%20e%20quero%20aprovar%20o%20projeto." target="_blank" rel="noopener">Aprovar o projeto</a><a class="btn g" id="aj" href="https://wa.me/556299444402?text=Ol%C3%A1%2C%20Mayse%21%20Vi%20a%20apresenta%C3%A7%C3%A3o%20da%20Contec%20e%20Velosfera%20e%20quero%20pedir%20um%20ajuste." target="_blank" rel="noopener">Pedir um ajuste</a></div></div></section>
 <footer><span><svg class="olli" viewBox="0 0 2420 1790" role="img" aria-label="Oficina OLLI"><use href="#olli"/></svg>Oficina OLLI · Itapuranga, GO</span><span>Imagens e vídeos ilustrativos. Medidas aproximadas.</span></footer>
 <div id="lb" role="dialog" aria-label="Imagem em tela cheia"><img alt=""><button id="lx" aria-label="Fechar">×</button><button id="lp" aria-label="Anterior">‹</button><button id="ln" aria-label="Próxima">›</button></div>
 <audio id="au" src="audio/trilha3.mp3" loop preload="none"></audio>
 <script>
 {const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const wa=t=>'https://wa.me/556299444402?text='+encodeURIComponent(t);
-$('#ap').href=wa('Olá, Mayse! Vi a apresentação da Contec e Velosfera e quero aprovar o projeto.');
-$('#aj').href=wa('Olá, Mayse! Vi a apresentação da Contec e Velosfera e quero pedir um ajuste.');
 $('#cmp input').oninput=e=>$('#cmp').style.setProperty('--x',e.target.value+'%');
 const A={r4:'Totem aceso visto de um lado',r6:'Totem aceso visto do outro lado',r7:'Detalhe das letras recortadas do totem'};
 $$('.seg button').forEach(b=>b.onclick=()=>{$$('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));const i=new Image();i.className='h';i.alt=A[b.dataset.s];i.onload=()=>{$('#side').append(i);i.offsetWidth;i.classList.remove('h');setTimeout(()=>{const l=$$('#side img');l.slice(0,-1).forEach(x=>x.remove())},650)};i.src='img/'+b.dataset.s+'.jpg'});
